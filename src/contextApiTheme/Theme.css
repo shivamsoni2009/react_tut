@@ -1,0 +1,16 @@
+.app{
+    min-height:100vh;
+    padding:40px;
+    transition:background-color 0.3s, color 0.3s;
+
+}
+
+.app.light {
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+.app.dark {
+  background-color: #111827;
+  color: #f9fafb;
+}
